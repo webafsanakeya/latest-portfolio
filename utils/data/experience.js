@@ -1,20 +1,20 @@
 export const experiences = [
   {
     id: 1,
-    title: 'Software Engineer I',
-    company: "Teton Private Ltd.",
-    duration: "(Jan 2022 - Present)"
+    title: 'Junior Frontend Developer Intern',
+    company: "WebNex IT, Dhaka",
+    duration: "(Sep 2025 - Apr 2026)"
   },
   {
     id: 2,
-    title: "FullStack Developer",
-    company: "Fiverr (freelance)",
-    duration: "(Jun 2021 - Jan 2022)"
+    title: "Full Stack Web Development",
+    company: "Programming Hero Bootcamp",
+    duration: "(2024 - 2025)"
   },
   {
     id: 3,
-    title: "Self Employed",
-    company: "Code and build something in everyday.",
-    duration: "(Jan 2018 - Present)"
+    title: "Self Learning & Building Projects",
+    company: "Next.js · TypeScript · Node.js · MongoDB",
+    duration: "(2024 - Present)"
   }
 ]

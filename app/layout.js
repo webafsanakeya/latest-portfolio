@@ -10,9 +10,9 @@ import "./css/globals.scss";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "Portfolio of Abu Said - Software Developer",
+  title: "Portfolio of Afsana Noor Keya - Full Stack Web Developer",
   description:
-    "This is the portfolio of Abu Said. I am a full stack developer and a self taught developer. I love to learn new things and I am always open to collaborating with others. I am a quick learner and I am always looking for new challenges.",
+    "This is the portfolio of Afsana Noor Keya. I am a Full Stack Web Developer from Dhaka, Bangladesh. I work with Next.js, TypeScript, and WordPress. I love building responsive, user-friendly web apps and solving real-world problems with code.",
 };
 
 export default function RootLayout({ children }) {
