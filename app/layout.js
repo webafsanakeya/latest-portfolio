@@ -13,6 +13,9 @@ export const metadata = {
   title: "Portfolio of Afsana Noor Keya - Full Stack Web Developer",
   description:
     "This is the portfolio of Afsana Noor Keya. I am a Full Stack Web Developer from Dhaka, Bangladesh. I work with Next.js, TypeScript, and WordPress. I love building responsive, user-friendly web apps and solving real-world problems with code.",
+    icons: {
+    icon: '/favicon.png',
+    }
 };
 
 export default function RootLayout({ children }) {
